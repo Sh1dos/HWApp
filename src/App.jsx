@@ -29,7 +29,7 @@ function App() {
 
 
       <Container>
-        <h1>Vite + React</h1>
+        <h1>Hello World App</h1>
         <div className="card">
           <button onClick={() => setCount((count) => count + 1)}>
             count is {count}
@@ -42,9 +42,7 @@ function App() {
           </div>
           
 
-          <p>
-            Edit <code>src/App.jsx</code> and save to test HMR
-          </p>
+          
         </div>
         
         <p className="read-the-docs">
